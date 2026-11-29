@@ -1,0 +1,51 @@
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pgpass
+pgpass.conf
+
+# PostgreSQL local data, backups, and transient files
+postgres-data/
+pgdata/
+*.dump
+*.backup
+*.sql.bak
+*.sql.tmp
+
+# Internal project planning and milestone tracking
+docs/milestones/
+docs/Ins.txt
+docs/DESIGN_CHANGES.md
+PROGRESS.md
+CONFLICTS.md
+
+# Dependencies, generated output, coverage, and caches
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+.cache/
+.pytest_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
