@@ -53,4 +53,4 @@ FROM pg_depend dep
 JOIN target ON target.table_oid IS NOT NULL
 LEFT JOIN pg_constraint con ON con.oid = dep.objid AND dep.classid = 'pg_constraint'::regclass
 WHERE dep.refobjid = target.table_oid
-ORDER BY dependent_catalog::text, dependent_object;
+ORDER BY dep.classid::regclass::text, dependent_object;

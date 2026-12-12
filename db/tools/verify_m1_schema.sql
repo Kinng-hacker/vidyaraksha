@@ -19,7 +19,7 @@ WHERE conrelid IN (
     'public.terms_version'::regclass,
     'public.system_setting'::regclass
 )
-ORDER BY table_name::text, conname;
+ORDER BY conrelid::regclass::text, conname;
 
 SELECT indexname, tablename
 FROM pg_indexes
