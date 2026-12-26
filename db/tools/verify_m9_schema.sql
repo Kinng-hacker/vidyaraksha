@@ -1,0 +1,3 @@
+SELECT table_name FROM information_schema.tables WHERE table_schema='public' AND table_name IN ('support_query','query_message','audit_event') ORDER BY table_name;
+SELECT conname,conrelid::regclass FROM pg_constraint WHERE conrelid IN ('public.support_query'::regclass,'public.query_message'::regclass,'public.audit_event'::regclass) ORDER BY conrelid::regclass::text,conname;
+SELECT tgname,tgrelid::regclass FROM pg_trigger WHERE NOT tgisinternal AND tgrelid IN ('public.support_query'::regclass,'public.audit_event'::regclass,'public.policy'::regclass,'public.claim'::regclass,'public.bank_account'::regclass) ORDER BY tgrelid::regclass::text,tgname;
