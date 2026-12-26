@@ -1,0 +1,2 @@
+SELECT table_name FROM information_schema.tables WHERE table_schema='public' AND table_name IN ('claim','claim_status_history','school_verification','claim_decision','benefit_instalment','claim_payment') ORDER BY table_name;
+SELECT conname,conrelid::regclass FROM pg_constraint WHERE conrelid::regclass::text IN ('claim','claim_status_history','school_verification','claim_decision','benefit_instalment','claim_payment') ORDER BY conrelid::regclass::text,conname;
